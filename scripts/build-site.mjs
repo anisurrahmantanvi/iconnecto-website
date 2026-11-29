@@ -41,7 +41,7 @@ function page(slug, title, body, description) {
   }
 }
 
-const APP = process.env.APP_URL || 'https://anisurrahmantanvi.github.io/hmm/'
+const APP = process.env.APP_URL || 'https://anisurrahmantanvi.github.io/iconnecto/'
 page('about', 'About', `
 <h1>${cfg.appName}</h1>
 <p class="muted">Connect with friends, share moments, chat and call, in one app.</p>
