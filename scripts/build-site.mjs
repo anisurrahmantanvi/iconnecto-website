@@ -56,14 +56,16 @@ page('about', 'About', `
 <li>Make your profile your own: theme colour, background, layout and a profile song.</li>
 <li>Save posts, add accounts to Favorites, and see a Favorites-only feed.</li>
 <li>Join and create communities.</li>
+<li>Share Stories that disappear after 24 hours.</li>
 </ul>
 <h3>Connect</h3>
 <ul>
 <li>Add friends, follow people, and discover new people, posts and communities with search.</li>
 <li>Private chat with message requests, replies, forwarding, emoji reactions, read receipts, typing and online status, and chat archive.</li>
 <li>Voice and video calls that ring even when the app is in the background (Android).</li>
-<li><strong>iConnecto AI</strong>, a free assistant in Messages for questions, writing help and ideas.</li>
-<li>Push notifications with controls for messages, calls, likes, comments, pause and quiet hours.</li>
+<li><strong>iConnecto AI</strong>, a free assistant in Messages for questions, writing help, ideas and page or app design previews. Send it a photo to ask about, talk to it by voice (it can speak back), and create pictures from a description in its picture studio.</li>
+<li>Push notifications with controls for messages, calls, likes, comments, pause and quiet hours, plus occasional announcements about new features.</li>
+<li>Sign in with your email or your username.</li>
 <li>Available in English, Bangla and Hindi.</li>
 <li>Choose your layout: Thumb Arc (one round button under your thumb) or the classic bottom bar.</li>
 </ul>
@@ -75,12 +77,14 @@ page('about', 'About', `
 <li>Two-step verification with an authenticator app or email code, trusted devices and sign-in alerts.</li>
 <li>Download your information, deactivate or permanently delete your account at any time.</li>
 <li>Blue verified badge for verified accounts.</li>
+<li>New posts are checked automatically for sexual content. Flagged posts can be covered as Sensitive and are reviewed by an administrator.</li>
+<li>Limits on how fast one account can post, comment and message, to stop spam.</li>
 <li>No ads and no selling of your data.</li>
 </ul>
 <h3>Coming soon</h3>
 <ul>
 <li>Buy &amp; Sell marketplace with safe-deal tools.</li>
-<li>Stories and more creator tools.</li>
+<li>More creator tools.</li>
 </ul>
 <h2>Get the app</h2>
 <p>Open iConnecto in your browser now. The Android app is coming to Google Play.</p>
@@ -98,7 +102,7 @@ const privacy = `
 <h1>Privacy Policy</h1><p class="muted">${cfg.appName} · Last updated ${cfg.updated}</p>
 <p>${cfg.appName} is a social app for sharing posts, chatting and calling. This page explains what information the app uses, why, who else handles it, and how you can control or delete it.</p>
 <h2>What we collect</h2><ul>
-<li><strong>Account:</strong> your email address and password (the password is stored only as a secure hash by our sign-in provider).</li>
+<li><strong>Account:</strong> your email address, username and password (the password is stored only as a secure hash by our sign-in provider).</li>
 <li><strong>Profile:</strong> username, display name, bio, profile and cover photos, and optional About details you add (work, education, location, relationship status).</li>
 <li><strong>Content you create:</strong> posts, photos, music you attach, comments, reactions, saved posts, communities and Pages you join or manage, and messages you send.</li>
 <li><strong>Connections and safety:</strong> your friends and followers, accounts you block, and reports you file. Reports are reviewed by iConnecto administrators, who can remove content that breaks the rules; these actions are logged.</li>
@@ -108,7 +112,8 @@ const privacy = `
 <li><strong>Support requests:</strong> messages you send from Settings → Support, with basic device information to help us fix problems.</li>
 <li><strong>Calls:</strong> the call's status and technical set-up messages so the call can connect. Voice and video go directly between phones where possible. We do not record calls.</li>
 <li><strong>Page messages:</strong> messages people send to a Page and the Page's replies, visible to the Page's owner and admins and to the person who wrote.</li>
-<li><strong>iConnecto AI:</strong> the messages you type to the assistant are sent through our server to Google's Gemini service to produce a reply. We do not store those conversations on our servers. We only count how many requests you make each day to apply a daily limit. The chat history you see is kept on your own phone, and you can clear it at any time.</li>
+<li><strong>iConnecto AI:</strong> the messages you type to the assistant are sent through our server to Google's Gemini service to produce a reply. We do not store those conversations on our servers. We only count how many requests and pictures you make each day to apply a daily limit. The chat history you see is kept on your own phone, and you can clear it at any time. If you attach a photo, it is sent with your message to Gemini for that one reply. If you use voice, your phone's own speech recognition (on Android this is provided by Google) turns your speech into text, and your phone reads replies aloud. When you ask for a picture, your description is sent to Gemini, or, if that is not available, rewritten by Gemini and sent to the free image service Pollinations (pollinations.ai), which returns the picture. Do not put names, faces or private details in picture requests.</li>
+<li><strong>Automatic safety check of posts:</strong> when you publish a post, its text and photos are sent to Google Gemini to check for sexual content. We do not keep the photos for this. We store only the result (a level, a short reason and the post it belongs to) so that an administrator can review flagged posts. A flag does not by itself delete anything.</li>
 <li><strong>Sign-in records:</strong> when you sign in or open the app, we record your IP address and your device or browser type, for security and to stop abuse. You can see your own records in Settings → Login activity. We keep them for 90 days and then delete them. Only an iConnecto administrator investigating abuse can look at another person's records, and each look is logged. We do not sell them or use them for advertising, and we do not work out your location from them.</li>
 <li><strong>Chat attachments:</strong> photos, files, audio and voice messages you send are stored in a private storage area that only the members of that chat can open. A shared location, contact card or event is stored inside the message text. Attachments are not removed automatically when a message disappears, and are not scanned. Your location is read only when you choose to send it.</li>
 <li><strong>Safe Deal chats:</strong> when you create or join a Safe Deal, the deal title, terms, amount note and messages are stored. Every iConnecto administrator is added to the deal as a mediator and can read it. iConnecto does not hold or move money and cannot guarantee payment or delivery. Deal messages cannot be edited or deleted.</li>
@@ -120,7 +125,8 @@ const privacy = `
 <li>We do not read your contacts or location.</li></ul>
 <h2>Permissions</h2><p>The Android app may ask for the camera and microphone (calls, photos, video), photos you choose to upload, and permission to show notifications. You can change each one in your phone's settings.</p>
 <h2>Who handles your information</h2><ul>
-<li><strong>Google Gemini</strong> writes the replies of iConnecto AI. Text you send to the assistant is processed by Google under its terms for the Gemini API. On free usage tiers Google may use such content to improve its products, so do not share passwords or private secrets with the assistant.</li>
+<li><strong>Pollinations</strong> (pollinations.ai) may draw a picture from a text description when you use the AI picture studio and Gemini's picture service is unavailable. It receives only the description, never your account details.</li>
+<li><strong>Google Gemini</strong> writes the replies of iConnecto AI and checks new posts for sexual content. Text you send to the assistant is processed by Google under its terms for the Gemini API. On free usage tiers Google may use such content to improve its products, so do not share passwords or private secrets with the assistant.</li>
 <li><strong>Supabase</strong> stores the database, sign-in, uploaded files and real-time messages.</li>
 <li><strong>Google Firebase Cloud Messaging</strong> delivers push notifications. A notification's text, such as the beginning of a message, passes through Google to reach your phone.</li>
 <li><strong>Google (STUN)</strong> helps two phones find each other for a call, which shares network addresses needed to connect.</li>
